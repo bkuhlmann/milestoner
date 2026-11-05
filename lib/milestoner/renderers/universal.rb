@@ -6,11 +6,11 @@ module Milestoner
   module Renderers
     # The primary renderer for multiple input formats as HTML.
     class Universal
+      DELEGATES = {asciidoc: Asciidoc.new, markdown: Markdown.new}.freeze
+
       include Dependencies[:settings]
 
       using Refinements::Binding
-
-      DELEGATES = {asciidoc: Asciidoc.new, markdown: Markdown.new}.freeze
 
       def initialize(delegates: DELEGATES, **)
         super(**)

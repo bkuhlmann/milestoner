@@ -6,11 +6,11 @@ module Milestoner
   module Commits
     # Collects commits since last tag, a specific range, or all commits if untagged.
     class Collector
-      include Dry::Monads[:result]
-      include Dependencies[:git]
-
       MIN = :last
       MAX = :HEAD
+
+      include Dry::Monads[:result]
+      include Dependencies[:git]
 
       def call(min: MIN, max: MAX) = git.tagged? ? slice(min, max) : all
 

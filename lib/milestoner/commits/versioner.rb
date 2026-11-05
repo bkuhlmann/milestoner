@@ -8,12 +8,12 @@ module Milestoner
   module Commits
     # Calculates next version based on commit trailer version keys.
     class Versioner
+      DEFAULTS = {trailer_key: "Milestone", fallback: Versionaire::Version.new}.freeze
+
       include Dependencies[:git, :logger]
       include Dry::Monads[:result]
 
       using Versionaire::Cast
-
-      DEFAULTS = {trailer_key: "Milestone", fallback: Versionaire::Version.new}.freeze
 
       def initialize(defaults: DEFAULTS, collector: Collector.new, **)
         super(**)
