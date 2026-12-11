@@ -1,4 +1,4 @@
-<details id="<%= commit.sha %>" class="row" x-bind:open="open">
+<details id="<%= commit.dom_id :commit %>" class="row" x-bind:open="open">
   <summary class="summary <%= commit.kind %>">
     <img src="https://alchemists.io/images/projects/milestoner/icons/<%= commit.icon %>.png"
          alt="<%= commit.kind %>"
@@ -29,7 +29,9 @@
     <div class="tag <%= commit.tag %>"><%= commit.tag %></div>
 
     <div class="message">
-      <h1 class="bar">Message</h1>
+      <h1 id="<%= commit.dom_id :content %>" class="bar">
+        <a href="#<%= commit.dom_id :content %>">Message</a>
+      </h1>
       <div class="content">
         <%= scope(:content, content: commit.safe_body).call %>
       </div>

@@ -87,7 +87,7 @@ RSpec.describe Milestoner::Builders::Site::Pager do
 
     it "renders message" do
       builder.call past, present, future
-      expect(path.read).to include(%(<h1 class="bar">Message</h1>))
+      expect(path.read).to include(%(<a href="#content-180dec7d8ae8">Message</a>))
     end
 
     it "renders notes" do
