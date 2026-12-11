@@ -57,11 +57,11 @@
 
         <h3 class="label">Signature</h3>
 
-        <button class="button line <%= commit.security %>" popovertarget="<%= commit.popover_id %>">
+        <button class="button line <%= commit.security %>" popovertarget="<%= commit.dom_id :po %>">
           <span class="signature"><%= commit.signature_label %></span>
         </button>
 
-        <dialog id="<%= commit.popover_id %>" class="popover <%= commit.security %>" popover="auto">
+        <dialog id="<%= commit.dom_id :po %>" class="popover <%= commit.security %>" popover="auto">
           <h2 class="sublabel">SHA</h2>
           <pre><%= commit.sha %></pre>
 

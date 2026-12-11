@@ -45,6 +45,8 @@ module Milestoner
 
         def created_at_machine = created_at.strftime "%Y-%m-%dT%H:%M:%S%z"
 
+        def dom_id(prefix) = "#{prefix}-#{sha}"
+
         def kind
           if prefixes.include? prefix then "normal"
           elsif directive? then "alert"
@@ -90,8 +92,6 @@ module Milestoner
 
           milestone
         end
-
-        def popover_id = "po-#{sha}"
 
         def security = signature == "Good" ? "secure" : "insecure"
 

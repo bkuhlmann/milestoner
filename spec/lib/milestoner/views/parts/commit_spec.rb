@@ -80,6 +80,12 @@ RSpec.describe Milestoner::Views::Parts::Commit do
     end
   end
 
+  describe "#dom_id" do
+    it "answers ID" do
+      expect(part.dom_id(:po)).to eq("po-180dec7d8ae8")
+    end
+  end
+
   describe "#kind" do
     it "answers normal when valid" do
       expect(part.kind).to eq("normal")
@@ -253,12 +259,6 @@ RSpec.describe Milestoner::Views::Parts::Commit do
 
     it "answers safe notes" do
       expect(part.safe_notes).to eq(%(<a href="https://test.com" rel="nofollow">Test</a>))
-    end
-  end
-
-  describe "#popover_id" do
-    it "answers ID" do
-      expect(part.popover_id).to eq("po-180dec7d8ae8")
     end
   end
 
