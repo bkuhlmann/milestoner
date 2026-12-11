@@ -44,7 +44,7 @@ RSpec.describe Milestoner::Views::Scopes::TagSignature do
             <span class="signature">🔒 Tag (secure)</span>
           </button>
 
-          <div id="po-tag" class="popover secure" popover="auto">
+          <dialog id="po-tag" class="popover secure" popover="auto">
             <h1 class="label">Version 0.0.0</h1>
 
             <h2 class="sublabel">SHA</h2>
@@ -57,7 +57,7 @@ RSpec.describe Milestoner::Views::Scopes::TagSignature do
           ThJRucDpBXYCTm+Fx5j1H/Hct5Xd57CEISXiUcSqLgwhvR2O4/DvLzNDhAQ3ML6x
           -----END PGP SIGNATURE-----
           </pre>
-          </div>
+          </dialog>
         CONTENT
       end
     end
@@ -71,10 +71,10 @@ RSpec.describe Milestoner::Views::Scopes::TagSignature do
             <span class="signature">🔓 Tag (insecure)</span>
           </button>
 
-          <div id="po-tag" class="popover insecure" popover="auto">
+          <dialog id="po-tag" class="popover insecure" popover="auto">
             <h1 class="label">Version </h1>
             <p>No signature found.</p>
-          </div>
+          </dialog>
         CONTENT
       end
     end

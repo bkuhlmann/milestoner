@@ -33,7 +33,7 @@
 
   <button class="help" popovertarget="po-shortcuts"></button>
 
-  <div id="po-shortcuts" class="popover" popover="auto">
+  <dialog id="po-shortcuts" class="popover" popover="auto">
     <h2 class="label">Keyboard Shortcuts</h2>
 
     <ul class="shortcuts">
@@ -44,7 +44,7 @@
       <li class="shortcut"><kbd class="key">←</kbd>: View previous version.</li>
       <li class="shortcut"><kbd class="key">→</kbd>: View next version.</li>
     </ul>
-  </div>
+  </dialog>
 
   <% if tag.empty? %>
     <p class="dormant"></p>
