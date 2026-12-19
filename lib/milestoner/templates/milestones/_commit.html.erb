@@ -29,16 +29,20 @@
     <div class="tag <%= commit.tag %>"><%= commit.tag %></div>
 
     <div class="message">
-      <h1 id="<%= commit.dom_id :content %>" class="bar">
-        <a href="#<%= commit.dom_id :content %>">Message</a>
+      <h1 id="<%= commit.dom_id :message %>" class="bar">
+        <a href="#<%= commit.dom_id :message %>">Message</a>
       </h1>
+
       <div class="content">
         <%= scope(:content, content: commit.safe_body).call %>
       </div>
     </div>
 
     <div class="notes">
-      <h2 class="bar">Notes</h2>
+      <h2 id="<%= commit.dom_id :notes %>" class="bar">
+        <a href="#<%= commit.dom_id :notes %>">Notes</a>
+      </h2>
+
       <div class="content">
         <%= scope(:content, content: commit.safe_notes).call %>
       </div>

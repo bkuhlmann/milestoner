@@ -87,12 +87,12 @@ RSpec.describe Milestoner::Builders::Site::Pager do
 
     it "renders message" do
       builder.call past, present, future
-      expect(path.read).to include(%(<a href="#content-180dec7d8ae8">Message</a>))
+      expect(path.read).to include(%(<a href="#message-180dec7d8ae8">Message</a>))
     end
 
     it "renders notes" do
       builder.call past, present, future
-      expect(path.read).to include(%(<h2 class="bar">Notes</h2>))
+      expect(path.read).to include(%(<a href="#notes-180dec7d8ae8">Notes</a>))
     end
 
     it "renders valid when signature exists" do
