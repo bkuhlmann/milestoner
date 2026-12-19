@@ -353,6 +353,10 @@
 
   font-family: var(--font-family);
 
+  a[href^="#"] {
+    color: inherit;
+  }
+
   blockquote {
     background-color: var(--color-silver);
     border-left: 0.5rem solid var(--color-slate);
@@ -961,15 +965,6 @@
         border-radius: 0.5rem;
         grid-area: message;
         margin-top: 1rem;
-
-        a {
-          color: inherit;
-          text-decoration: none;
-
-          &:hover, &:focus-visible {
-            text-decoration: underline;
-          }
-        }
 
         .bar {
           background-color: var(--color-smoke);
