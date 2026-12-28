@@ -58,18 +58,18 @@ module Milestoner
 
         def security = signature ? "🔒 Tag (secure)" : "🔓 Tag (insecure)"
 
-        def total_commits = commit_count.then { |total| "#{total} commit".pluralize "s", total }
+        def total_commits = commit_count.then { |total| "#{total} commit".pluralize total }
 
-        def total_files = file_count.then { |total| "#{total} file".pluralize "s", total }
+        def total_files = file_count.then { |total| "#{total} file".pluralize total }
 
         def total_deletions
-          deletion_count.then { |total| "#{total} deletion".pluralize "s", total }
+          deletion_count.then { |total| "#{total} deletion".pluralize total }
         end
 
         def total_duration = duration.zero? ? "0 seconds" : durationer.call(duration)
 
         def total_insertions
-          insertion_count.then { |total| "#{total} insertion".pluralize "s", total }
+          insertion_count.then { |total| "#{total} insertion".pluralize total }
         end
 
         def uri = format settings.project_uri_version, id: version

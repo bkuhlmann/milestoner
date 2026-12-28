@@ -24,7 +24,7 @@ module Milestoner
 
       next if count.zero?
 
-      %(#{count} #{unit.pluralize "s", count})
+      %(#{count} #{unit.pluralize count})
     end
 
     result.compact.to_sentence
