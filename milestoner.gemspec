@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "gitt", "~> 6.0"
   spec.add_dependency "hanami-view", "~> 3.1"
   spec.add_dependency "infusible", "~> 6.0"
-  spec.add_dependency "lode", "~> 3.0"
+  spec.add_dependency "lode", "~> 4.0"
   spec.add_dependency "redcarpet", "~> 3.6"
   spec.add_dependency "refinements", "~> 15.0"
   spec.add_dependency "rouge", "~> 5.1"
