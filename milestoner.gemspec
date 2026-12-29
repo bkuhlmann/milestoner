@@ -42,7 +42,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "rss", "~> 0.3"
   spec.add_dependency "runcom", "~> 14.0"
   spec.add_dependency "sanitize", "~> 7.0"
-  spec.add_dependency "sod", "~> 2.0"
+  spec.add_dependency "sod", "~> 3.0"
   spec.add_dependency "spek", "~> 6.0"
   spec.add_dependency "tone", "~> 4.0"
   spec.add_dependency "versionaire", "~> 16.0"
