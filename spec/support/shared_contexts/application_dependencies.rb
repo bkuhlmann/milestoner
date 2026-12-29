@@ -20,11 +20,10 @@ RSpec.shared_context "with application dependencies" do
 
   before do
     settings.with! Etcher.call(
-      Milestoner::Container[:registry].remove_loader(1)
+      Milestoner::Container[:registry].remove_loader(:xdg)
                                       .add_loader(
                                         :hash,
-                                        project_name: "test",
-                                        project_version: "1.2.3"
+                                        with: {project_name: "test", project_version: "1.2.3"}
                                       ),
       build_output: temp_dir,
       generator_version: "3.2.1",
