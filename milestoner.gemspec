@@ -32,7 +32,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "dry-monads", "~> 1.11"
   spec.add_dependency "dry-schema", "~> 1.17"
   spec.add_dependency "etcher", "~> 5.0"
-  spec.add_dependency "gitt", "~> 5.3"
+  spec.add_dependency "gitt", "~> 6.0"
   spec.add_dependency "hanami-view", "~> 3.1"
   spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "lode", "~> 3.0"
